@@ -1,0 +1,7 @@
+{
+  "transactions": [
+    {"transaction_id": "t1", "order_id": "o1", "amount": 120.5, "status": "paid"},
+    {"transaction_id": "t2", "order_id": "o2", "amount": 75.0,  "status": "paid"},
+    {"transaction_id": "t3", "order_id": "o3", "amount": 150.0, "status": "paid"}
+  ]
+}

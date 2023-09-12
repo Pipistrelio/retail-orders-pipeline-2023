@@ -1,0 +1,7 @@
+{
+  "orders": [
+    {"order_id": "o1", "customer_id": "c1", "total_price": 120.5, "created_at": "2023-04-03T10:00:00Z"},
+    {"order_id": "o2", "customer_id": "c2", "total_price": 75.0, "created_at": "2023-04-04T12:30:00Z"},
+    {"order_id": "o3", "customer_id": "c1", "total_price": 150.0, "created_at": "2023-04-06T09:00:00Z"}
+  ]
+}

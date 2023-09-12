@@ -1,0 +1,6 @@
+{
+  "customers": [
+    {"customer_id": "c1", "name": "Alice", "email": "alice@example.com"},
+    {"customer_id": "c2", "name": "Bob",   "email": "bob@example.com"}
+  ]
+}

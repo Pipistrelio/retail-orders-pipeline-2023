@@ -1,0 +1,7 @@
+CREATE OR REPLACE VIEW VW_SALES_DAILY AS
+SELECT DATE_TRUNC('day', created_at) AS day, SUM(total_price) AS revenue
+FROM ORDERS
+GROUP BY 1;
+
+CREATE OR REPLACE VIEW VW_AOV AS
+SELECT AVG(total_price) AS avg_order_value FROM ORDERS;
